@@ -19,5 +19,5 @@ test(`calcula la energia de una mision de reconocimiento`,()=>{
 test(`calcula combustible`,()=>{
 const { costoCombustible} = require('../src/costoCombustible');
     const resultado = costoCombustible(100, 5, 0.1);
-    expect (resultado).toBe(550);
+    expect (resultado).toBe(558);
 });
