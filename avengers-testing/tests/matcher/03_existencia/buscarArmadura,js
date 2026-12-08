@@ -1,0 +1,6 @@
+function buscarArmadura(
+    armaduras, modelos){
+        const armadura = armaduras.find(elemento=>elemento.modelo === modelo)
+    return energia >= 50 || null;
+}
+nodule.exports = {buscarArmadura};

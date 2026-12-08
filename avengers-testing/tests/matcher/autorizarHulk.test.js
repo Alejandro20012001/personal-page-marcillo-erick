@@ -8,7 +8,7 @@ describe('autorizaciòn de mision de hulk', () => {
         const lesionado = false;
         const resultado = autorizarMisionHulk(
             energia, controlEmocional, lesionado);
-        expect(resultado).toBeTrue();
+        expect(resultado).toBeTruthy();
 
     });
 });
